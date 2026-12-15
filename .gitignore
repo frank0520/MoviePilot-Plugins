@@ -166,3 +166,36 @@ cython_debug/
 node_modules/
 yarn.lock
 .DS_Store
+
+# ===== 本地开发定制：只上传插件必要内容 =====
+# 本地配置与凭据（含 API_TOKEN、管理员密码），绝不上传
+.dev-config/
+app.env
+*.env
+.env.*
+api_token*
+credentials*
+*.pem
+*.key
+
+# 运行时数据 / 缓存 / 数据库 / 日志
+data/
+logs/
+*.db
+*.sqlite
+*.sqlite3
+
+# 官方参考资源：本地保留作开发参考，不上传
+/references/
+/docs/
+/tests/
+/scripts/
+/.github/
+/.githooks/
+pytest.ini
+AGENTS.md
+package.v2.json
+
+# 图标：只保留骨架引用的 Moviepilot_A.png，其余官方图标不上传
+/icons/*
+!/icons/Moviepilot_A.png
